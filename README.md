@@ -1,6 +1,6 @@
 3. Todo App README.md
 
-```md
+
 React Todo App
 
 A simple and clean Todo application built with React.js that helps users manage daily tasks efficiently.
